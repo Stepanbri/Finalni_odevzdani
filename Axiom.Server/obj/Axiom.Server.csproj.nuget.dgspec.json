@@ -1,0 +1,402 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Server/Axiom.Server.csproj": {}
+  },
+  "projects": {
+    "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Client/Axiom.Client.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Client/Axiom.Client.csproj",
+        "projectName": "Axiom.Client",
+        "projectPath": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Client/Axiom.Client.csproj",
+        "packagesPath": "/home/stepanbri/.nuget/packages/",
+        "outputPath": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Client/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/stepanbri/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/Axiom.Domain.csproj": {
+                "projectPath": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/Axiom.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Components.WebAssembly": {
+              "target": "Package",
+              "version": "[8.0.27, )"
+            },
+            "Microsoft.AspNetCore.Components.WebAssembly.DevServer": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.27, )"
+            },
+            "Microsoft.AspNetCore.SignalR.Client": {
+              "target": "Package",
+              "version": "[8.0.*, )"
+            },
+            "Microsoft.NET.ILLink.Tasks": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.27, )",
+              "autoReferenced": true
+            },
+            "Microsoft.NET.Sdk.WebAssembly.Pack": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.27, )",
+              "autoReferenced": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.27, 8.0.27]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Runtime.Mono.browser-wasm",
+              "version": "[8.0.27, 8.0.27]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.127/PortableRuntimeIdentifierGraph.json"
+        }
+      },
+      "runtimes": {
+        "browser-wasm": {
+          "#import": []
+        }
+      }
+    },
+    "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/Axiom.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/Axiom.Domain.csproj",
+        "projectName": "Axiom.Domain",
+        "projectPath": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/Axiom.Domain.csproj",
+        "packagesPath": "/home/stepanbri/.nuget/packages/",
+        "outputPath": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/stepanbri/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.27, 8.0.27]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.127/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/Axiom.GameEngine.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/Axiom.GameEngine.csproj",
+        "projectName": "Axiom.GameEngine",
+        "projectPath": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/Axiom.GameEngine.csproj",
+        "packagesPath": "/home/stepanbri/.nuget/packages/",
+        "outputPath": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/stepanbri/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/Axiom.Domain.csproj": {
+                "projectPath": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/Axiom.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.*, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.27, 8.0.27]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.127/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/Axiom.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/Axiom.Infrastructure.csproj",
+        "projectName": "Axiom.Infrastructure",
+        "projectPath": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/Axiom.Infrastructure.csproj",
+        "packagesPath": "/home/stepanbri/.nuget/packages/",
+        "outputPath": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/stepanbri/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/Axiom.Domain.csproj": {
+                "projectPath": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/Axiom.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.*, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[8.0.*, )"
+            },
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.*, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.27, 8.0.27]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.127/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Server/Axiom.Server.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Server/Axiom.Server.csproj",
+        "projectName": "Axiom.Server",
+        "projectPath": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Server/Axiom.Server.csproj",
+        "packagesPath": "/home/stepanbri/.nuget/packages/",
+        "outputPath": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Server/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/stepanbri/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Client/Axiom.Client.csproj": {
+                "projectPath": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Client/Axiom.Client.csproj"
+              },
+              "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/Axiom.GameEngine.csproj": {
+                "projectPath": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/Axiom.GameEngine.csproj"
+              },
+              "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/Axiom.Infrastructure.csproj": {
+                "projectPath": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/Axiom.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Components.WebAssembly.Server": {
+              "target": "Package",
+              "version": "[8.0.*, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.*, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.27, 8.0.27]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.127/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

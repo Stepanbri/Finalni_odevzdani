@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "kgbZvNANBjFNY+wdz4vRPImbQjcNGhW1iT0hZPZZZ4FQ6llyPHhB+44Y+/ovQlxsqL+GZ8DcetfgOXVd4ako0g==",
+  "success": true,
+  "projectFilePath": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/Axiom.Domain.csproj",
+  "expectedPackageFiles": [
+    "/home/stepanbri/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.27/microsoft.aspnetcore.app.ref.8.0.27.nupkg.sha512"
+  ],
+  "logs": []
+}

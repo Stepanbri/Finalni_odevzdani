@@ -1,0 +1,17 @@
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/bin/Debug/net8.0/Axiom.Infrastructure.deps.json
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/bin/Debug/net8.0/Axiom.Infrastructure.runtimeconfig.json
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/bin/Debug/net8.0/Axiom.Infrastructure.dll
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/bin/Debug/net8.0/Axiom.Infrastructure.pdb
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/bin/Debug/net8.0/Axiom.Domain.dll
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/bin/Debug/net8.0/Axiom.Domain.pdb
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/obj/Debug/net8.0/Axiom.Infrastructure.csproj.AssemblyReference.cache
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/obj/Debug/net8.0/Axiom.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/obj/Debug/net8.0/Axiom.Infrastructure.AssemblyInfoInputs.cache
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/obj/Debug/net8.0/Axiom.Infrastructure.AssemblyInfo.cs
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/obj/Debug/net8.0/Axiom.Infrastructure.csproj.CoreCompileInputs.cache
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/obj/Debug/net8.0/Axiom.Infrastructure.csproj.CopyComplete
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/obj/Debug/net8.0/Axiom.Infrastructure.dll
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/obj/Debug/net8.0/refint/Axiom.Infrastructure.dll
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/obj/Debug/net8.0/Axiom.Infrastructure.pdb
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/obj/Debug/net8.0/Axiom.Infrastructure.genruntimeconfig.cache
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Infrastructure/obj/Debug/net8.0/ref/Axiom.Infrastructure.dll

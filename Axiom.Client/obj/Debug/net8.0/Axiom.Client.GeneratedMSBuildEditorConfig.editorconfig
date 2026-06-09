@@ -1,0 +1,71 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = browser
+build_property.RootNamespace = Axiom.Client
+build_property.RootNamespace = Axiom.Client
+build_property.ProjectDir = /home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Client/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = false
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Client
+build_property._RazorSourceGeneratorDebug = 
+
+[/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Client/App.razor]
+build_metadata.AdditionalFiles.TargetPath = QXBwLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Client/Pages/Game/BattleHud.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvR2FtZS9CYXR0bGVIdWQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Client/Pages/Game/GamePage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvR2FtZS9HYW1lUGFnZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Client/Pages/Game/Map.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvR2FtZS9NYXAucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Client/Pages/Login.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTG9naW4ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Client/Pages/MainMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTWFpbk1lbnUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Client/Pages/QuestionPackBrowser.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUXVlc3Rpb25QYWNrQnJvd3Nlci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Client/Pages/QuestionPackEditor.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUXVlc3Rpb25QYWNrRWRpdG9yLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Client/Pages/Register.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUmVnaXN0ZXIucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Client/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Client/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0L01haW5MYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-5n46czsi62
+
+[/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Client/Layout/NavMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0L05hdk1lbnUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-vb1xqfl97c

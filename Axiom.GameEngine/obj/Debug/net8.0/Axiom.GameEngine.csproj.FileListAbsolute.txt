@@ -1,0 +1,15 @@
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/bin/Debug/net8.0/Axiom.GameEngine.deps.json
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/bin/Debug/net8.0/Axiom.GameEngine.dll
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/bin/Debug/net8.0/Axiom.GameEngine.pdb
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/bin/Debug/net8.0/Axiom.Domain.dll
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/bin/Debug/net8.0/Axiom.Domain.pdb
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/obj/Debug/net8.0/Axiom.GameEngine.csproj.AssemblyReference.cache
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/obj/Debug/net8.0/Axiom.GameEngine.GeneratedMSBuildEditorConfig.editorconfig
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/obj/Debug/net8.0/Axiom.GameEngine.AssemblyInfoInputs.cache
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/obj/Debug/net8.0/Axiom.GameEngine.AssemblyInfo.cs
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/obj/Debug/net8.0/Axiom.GameEngine.csproj.CoreCompileInputs.cache
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/obj/Debug/net8.0/Axiom.GameEngine.csproj.CopyComplete
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/obj/Debug/net8.0/Axiom.GameEngine.dll
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/obj/Debug/net8.0/refint/Axiom.GameEngine.dll
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/obj/Debug/net8.0/Axiom.GameEngine.pdb
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/obj/Debug/net8.0/ref/Axiom.GameEngine.dll

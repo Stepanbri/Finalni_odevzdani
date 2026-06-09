@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "PNTSbrB1NR6SidLqrLpv/ELKypyMzK/Y5+53gxURPXj/40QgA3+Odv/141ki3EcCnGzUtjQDmi5srMi9cJd3sQ==",
+  "success": true,
+  "projectFilePath": "/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.GameEngine/Axiom.GameEngine.csproj",
+  "expectedPackageFiles": [
+    "/home/stepanbri/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.2/microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "/home/stepanbri/.nuget/packages/microsoft.extensions.logging.abstractions/8.0.3/microsoft.extensions.logging.abstractions.8.0.3.nupkg.sha512",
+    "/home/stepanbri/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.27/microsoft.aspnetcore.app.ref.8.0.27.nupkg.sha512"
+  ],
+  "logs": []
+}

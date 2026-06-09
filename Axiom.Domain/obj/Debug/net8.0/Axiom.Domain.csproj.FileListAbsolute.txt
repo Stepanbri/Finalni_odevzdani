@@ -1,0 +1,11 @@
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/bin/Debug/net8.0/Axiom.Domain.deps.json
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/bin/Debug/net8.0/Axiom.Domain.dll
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/bin/Debug/net8.0/Axiom.Domain.pdb
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/obj/Debug/net8.0/Axiom.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/obj/Debug/net8.0/Axiom.Domain.AssemblyInfoInputs.cache
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/obj/Debug/net8.0/Axiom.Domain.AssemblyInfo.cs
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/obj/Debug/net8.0/Axiom.Domain.csproj.CoreCompileInputs.cache
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/obj/Debug/net8.0/Axiom.Domain.dll
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/obj/Debug/net8.0/refint/Axiom.Domain.dll
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/obj/Debug/net8.0/Axiom.Domain.pdb
+/home/stepanbri/ZCU/PNET_SEM/Finalni_odevzdani/Axiom.Domain/obj/Debug/net8.0/ref/Axiom.Domain.dll
